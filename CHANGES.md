@@ -11,9 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Every release now reaches the plugin's page oposs-ceph on the Checkmk Exchange (exchange.checkmk.com) on its own; until now it was uploaded by hand and could lag behind GitHub. Checkmk reviews each upload before the Exchange shows it.
-
 ### Fixed
+
+## 0.2.2 - 2026-12-10
+
+### Changed
+
+- Every release now reaches the plugin's page oposs-ceph on the Checkmk Exchange (exchange.checkmk.com) on its own; until now it was uploaded by hand and could lag behind GitHub. Checkmk reviews each upload before the Exchange shows it.
 
 ## 0.2.1 - 2026-11-12
 ### Fixed
